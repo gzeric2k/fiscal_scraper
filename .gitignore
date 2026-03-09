@@ -52,6 +52,7 @@ data/cache/
 debug_*.json
 test_*.json
 *.log
+tsco*.json
 
 # OS specific
 .DS_Store
