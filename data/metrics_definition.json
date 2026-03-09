@@ -1,0 +1,5162 @@
+[
+  {
+    "id": 112,
+    "name": "Operating Revenues",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1096,
+    "name": "Cash And Equivalents",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2150,
+    "name": "Net Income",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": true,
+    "underline": false
+  },
+  {
+    "id": 357,
+    "name": "Other Revenues",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1069,
+    "name": "Short Term Investments",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2171,
+    "name": "Depreciation & Amortization",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 52,
+    "name": "Finance Div. Revenues",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1244,
+    "name": "Trading Asset Securities, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2182,
+    "name": "Amortization of Goodwill and Intangible Assets",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 70,
+    "name": "Insurance Division Revenues",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1002,
+    "name": "Total Cash And Short Term Investments",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": true,
+    "underline": false
+  },
+  {
+    "id": 2031,
+    "name": "Impairment of Oil, Gas & Mineral Properties",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 104,
+    "name": "Gain (Loss) on Sale of Assets, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1021,
+    "name": "Accounts Receivable, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2160,
+    "name": "Depreciation & Amortization, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": true,
+    "underline": false
+  },
+  {
+    "id": 106,
+    "name": "Gain (Loss) on Sale of Investment, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1206,
+    "name": "Other Receivables",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2014,
+    "name": "Amortization of Deferred Charges, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 110,
+    "name": "Interest And Invest. Income",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1048,
+    "name": "Notes Receivable",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2107,
+    "name": "Minority Interest in Earnings",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2179,
+    "name": "Other Non-Cash Items, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 90,
+    "name": "Other Revenues, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1001,
+    "name": "Total Receivables",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": true,
+    "underline": false
+  },
+  {
+    "id": 2026,
+    "name": "(Gain) Loss From Sale Of Asset",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Investing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 28,
+    "name": "Total Revenues",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": true,
+    "underline": false
+  },
+  {
+    "id": 1043,
+    "name": "Inventory",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2090,
+    "name": "(Gain) Loss on Sale of Investments",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Investing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1,
+    "name": "Cost Of Revenues",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1212,
+    "name": "Prepaid Expenses",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2019,
+    "name": "Asset Writedown & Restructuring Costs",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 34,
+    "name": "Cost of Goods Sold, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1032,
+    "name": "Finance Division Loans and Leases Current",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2033,
+    "name": "Net (Increase) Decrease in Loans Originated / Sold - Operating",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 51,
+    "name": "Finance Div. Operating Exp.",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1029,
+    "name": "Finance Division Other Current Assets, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2112,
+    "name": "Provision for Credit Losses",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 69,
+    "name": "Insurance Division Operating Expenses, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1267,
+    "name": "Other Current Assets",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2086,
+    "name": "(Income) Loss On Equity Investments",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Investing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 50,
+    "name": "Interest Expense - Finance Division",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1185,
+    "name": "Loans Held For Sale",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2127,
+    "name": "Stock-Based Compensation",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 10,
+    "name": "Gross Profit",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": true,
+    "underline": true
+  },
+  {
+    "id": 4074,
+    "name": "Gross Profit Margin",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Profitability",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 1117,
+    "name": "Deferred Tax Assets Current",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2135,
+    "name": "Tax Benefit from Stock Options",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 23,
+    "name": "Selling General & Admin Expenses",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1104,
+    "name": "Restricted Cash",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2111,
+    "name": "Provision and Write-off of Bad Debts",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 102,
+    "name": "Selling General & Admin Expenses, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1055,
+    "name": "Other Current Assets, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 49,
+    "name": "Exploration / Drilling Costs, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1008,
+    "name": "Total Current Assets",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": true,
+    "underline": false
+  },
+  {
+    "id": 2081,
+    "name": "Net Cash From Discontinued Operations",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 95,
+    "name": "Provision for Bad Debts",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1169,
+    "name": "Gross Property Plant And Equipment",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2047,
+    "name": "Other Operating Activities, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 101,
+    "name": "Stock-Based Compensation",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1075,
+    "name": "Accumulated Depreciation",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2010,
+    "name": "Change in Net Operating Assets",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 96,
+    "name": "Pre-Opening Costs",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1004,
+    "name": "Net Property Plant And Equipment",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": true,
+    "underline": false
+  },
+  {
+    "id": 2134,
+    "name": "Change in Trading Asset Securities",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 100,
+    "name": "R&D Expenses",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1054,
+    "name": "Long-term Investments",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2018,
+    "name": "Change In Accounts Receivable",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2,
+    "name": "Depreciation & Amortization, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1171,
+    "name": "Goodwill",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2099,
+    "name": "Change In Inventories",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 41,
+    "name": "Depreciation & Amortization",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1040,
+    "name": "Other Intangibles, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2017,
+    "name": "Change In Accounts Payable",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 31,
+    "name": "Amortization of Goodwill and Intangible Assets",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1033,
+    "name": "Finance Division Loans and Leases Long-Term",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2139,
+    "name": "Change in Unearned Revenues",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 71,
+    "name": "Impairment of Oil, Gas & Mineral Properties",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1034,
+    "name": "Finance Division Other Long-Term Assets, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2101,
+    "name": "Change In Income Taxes",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 260,
+    "name": "Other Operating Expenses",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1272,
+    "name": "Other Assets, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2084,
+    "name": "Change In Deferred Taxes",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 380,
+    "name": "Other Operating Expenses, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1088,
+    "name": "Accounts Receivable Long-Term",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2045,
+    "name": "Change in Other Net Operating Assets",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 21,
+    "name": "Operating Income",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": true,
+    "underline": true
+  },
+  {
+    "id": 4053,
+    "name": "Operating Margin",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Profitability",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 1050,
+    "name": "Loans Receivable Long-Term",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2006,
+    "name": "Cash from Operations",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Operating Activities",
+    "statement": "Cash Flow Statement",
+    "bold": true,
+    "underline": true
+  },
+  {
+    "id": 82,
+    "name": "Interest Expense, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1026,
+    "name": "Deferred Tax Assets Long-Term",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2021,
+    "name": "Capital Expenditure",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Investing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 65,
+    "name": "Interest And Investment Income",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1025,
+    "name": "Deferred Charges Long-Term",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2042,
+    "name": "Sale of Property, Plant, and Equipment",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Investing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 368,
+    "name": "Net Interest Expenses",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1060,
+    "name": "Other Long-Term Assets, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2057,
+    "name": "Cash Acquisitions",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Investing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 371,
+    "name": "Other Non Operating Expenses, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1007,
+    "name": "Total Assets",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Assets",
+    "statement": "Balance Sheet",
+    "bold": true,
+    "underline": true
+  },
+  {
+    "id": 2077,
+    "name": "Divestitures",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Investing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 47,
+    "name": "Income (Loss) On Equity Invest.",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1018,
+    "name": "Accounts Payable, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2177,
+    "name": "Other Investing Activities",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Investing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 38,
+    "name": "Currency Exchange Gains (Loss)",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1016,
+    "name": "Accrued Expenses, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2040,
+    "name": "Sale (Purchase) of Real Estate properties",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Investing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 85,
+    "name": "Other Non Operating Income (Expenses)",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1046,
+    "name": "Short-term Borrowings",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2029,
+    "name": "Sale (Purchase) of Intangible assets",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Investing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 4,
+    "name": "EBT, Excl. Unusual Items",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": true,
+    "underline": true
+  },
+  {
+    "id": 1279,
+    "name": "Current Portion of Long-Term Debt / Leases",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2027,
+    "name": "Investment in Marketable and Equity Securities, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Investing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 363,
+    "name": "Merger & Restructuring Charges",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1297,
+    "name": "Current Portion of Long-Term Debt",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2032,
+    "name": "Net (Increase) Decrease in Loans Originated / Sold - Investing",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Investing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 98,
+    "name": "Restructuring Charges",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1090,
+    "name": "Current Portion of Leases",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2051,
+    "name": "Other Investing Activities, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Investing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 80,
+    "name": "Merger & Related Restructuring Charges",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1030,
+    "name": "Finance Division Debt Current",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2005,
+    "name": "Cash from Investing",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Investing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": true,
+    "underline": true
+  },
+  {
+    "id": 209,
+    "name": "Impairment of Goodwill",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1031,
+    "name": "Finance Division Other Current Liabilities, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2043,
+    "name": "Short Term Debt Issued, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 62,
+    "name": "Gain (Loss) On Sale Of Investments",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1269,
+    "name": "Other Current Liabilities, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2034,
+    "name": "Long-Term Debt Issued, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 56,
+    "name": "Gain (Loss) On Sale Of Assets",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1094,
+    "name": "Current Income Taxes Payable",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2161,
+    "name": "Total Debt Issued",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 374,
+    "name": "Other Unusual Items, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1074,
+    "name": "Unearned Revenue Current, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2044,
+    "name": "Short Term Debt Repaid, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 32,
+    "name": "Asset Writedown",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1119,
+    "name": "Deferred Tax Liability Current",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2036,
+    "name": "Long-Term Debt Repaid, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 72,
+    "name": "In Process R&D Expenses",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1057,
+    "name": "Other Current Liabilities",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2166,
+    "name": "Total Debt Repaid",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 73,
+    "name": "Insurance Settlements",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1009,
+    "name": "Total Current Liabilities",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": true,
+    "underline": false
+  },
+  {
+    "id": 2169,
+    "name": "Issuance of Common Stock",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 77,
+    "name": "Legal Settlements",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1049,
+    "name": "Long-Term Debt",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2164,
+    "name": "Repurchase of Common Stock",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 87,
+    "name": "Other Unusual Items",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1183,
+    "name": "Long-Term Leases",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2181,
+    "name": "Issuance of Preferred Stock",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 139,
+    "name": "EBT, Incl. Unusual Items",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": true,
+    "underline": true
+  },
+  {
+    "id": 2172,
+    "name": "Repurchase of Preferred Stock",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 75,
+    "name": "Income Tax Expense",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1035,
+    "name": "Finance Division Debt Non Current",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2074,
+    "name": "Common Dividends Paid",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 7,
+    "name": "Earnings From Continuing Operations",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": true,
+    "underline": true
+  },
+  {
+    "id": 1036,
+    "name": "Finance Division Other Non Current Liabilities, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2116,
+    "name": "Preferred Dividends Paid",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 40,
+    "name": "Earnings Of Discontinued Operations",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1282,
+    "name": "Other Liabilities, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2072,
+    "name": "Common & Preferred Stock Dividends Paid",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 42,
+    "name": "Extraordinary Item & Accounting Change",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1256,
+    "name": "Unearned Revenue Non Current",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2022,
+    "name": "Common & Preferred Stock Dividends Paid",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1213,
+    "name": "Pension & Other Post Retirement Benefits",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2175,
+    "name": "Other Financing Activities",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 83,
+    "name": "Minority Interest",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1027,
+    "name": "Deferred Tax Liability Non Current",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2041,
+    "name": "Special Dividend Paid",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 15,
+    "name": "Net Income",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": true,
+    "underline": true
+  },
+  {
+    "id": 1062,
+    "name": "Other Non Current Liabilities",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2050,
+    "name": "Other Financing Activities, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 97,
+    "name": "Preferred Dividend and Other Adjustments",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1276,
+    "name": "Total Liabilities",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Liabilities",
+    "statement": "Balance Sheet",
+    "bold": true,
+    "underline": true
+  },
+  {
+    "id": 2004,
+    "name": "Cash from Financing",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financing Activities",
+    "statement": "Cash Flow Statement",
+    "bold": true,
+    "underline": true
+  },
+  {
+    "id": 16,
+    "name": "Net Income to Common Incl Extra Items",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1217,
+    "name": "Preferred Stock Redeemable",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2144,
+    "name": "Foreign Exchange Rate Adjustments",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Other",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 379,
+    "name": "Net Income to Common Excl. Extra Items",
+    "isCurrency": true,
+    "format": "number",
+    "category": null,
+    "statement": "Income Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1216,
+    "name": "Preferred Stock Non Redeemable",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2149,
+    "name": "Miscellaneous Cash Flow Adjustments",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Other",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1214,
+    "name": "Preferred Stock Convertible",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 2093,
+    "name": "Net Change in Cash",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Free Cash Flow",
+    "statement": "Cash Flow Statement",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1065,
+    "name": "Preferred Stock - Others",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1005,
+    "name": "Total Preferred Equity",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": true,
+    "underline": false
+  },
+  {
+    "id": 1270,
+    "name": "Common Stock & APIC",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1103,
+    "name": "Common Stock, Total",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1084,
+    "name": "Additional Paid In Capital",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1222,
+    "name": "Retained Earnings",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1281,
+    "name": "Treasury Stock & Other",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1248,
+    "name": "Treasury Stock",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1028,
+    "name": "Comprehensive Income and Other",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1006,
+    "name": "Total Common Equity",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": true,
+    "underline": false
+  },
+  {
+    "id": 1052,
+    "name": "Minority Interest",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": false,
+    "underline": false
+  },
+  {
+    "id": 1275,
+    "name": "Total Equity",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": true,
+    "underline": true
+  },
+  {
+    "id": 1013,
+    "name": "Total Liabilities And Equity",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Equity",
+    "statement": "Balance Sheet",
+    "bold": true,
+    "underline": false
+  },
+  {
+    "id": "returnOnInvestedCapital",
+    "name": "Return on Invested Capital",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "returnOnAssets",
+    "name": "Return on Assets",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "returnOnEquity",
+    "name": "Return on Equity",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4363,
+    "name": "Return on Total Capital",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "returnOnCapitalEmployed",
+    "name": "Return on Capital Employed",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "returnOnTangibleAssets",
+    "name": "Return on Tangible Assets",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "buybackYield",
+    "name": "Buyback Yield",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Buyback",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "debtPaydownYield",
+    "name": "Debt Paydown Yield",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Buyback",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "shareholderYield",
+    "name": "Shareholder Yield",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Buyback",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4001,
+    "name": "Receivables Turnover",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4042,
+    "name": "Days Sales Outstanding",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "payablesTurnover",
+    "name": "Payables Turnover",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4183,
+    "name": "Days Payables Outstanding",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4082,
+    "name": "Inventory Turnover",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4035,
+    "name": "Days Inventory Outstanding",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4184,
+    "name": "Cash Conversion Cycle",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4177,
+    "name": "Asset Turnover",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4066,
+    "name": "Fixed Asset Turnover",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4173,
+    "name": "Total Debt",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4364,
+    "name": "Net Debt",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 24152,
+    "name": "Total Shares Outstanding",
+    "isCurrency": false,
+    "format": "number",
+    "category": "Other",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 3217,
+    "name": "Weighted Avg. Shares Outstanding",
+    "isCurrency": false,
+    "format": "number",
+    "category": "Other",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 342,
+    "name": "Weighted Avg. Shares Outstanding Dil",
+    "isCurrency": false,
+    "format": "number",
+    "category": "Other",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4030,
+    "name": "Current Ratio",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4121,
+    "name": "Quick Ratio",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4047,
+    "name": "EBITDA Margin",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Profitability",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4094,
+    "name": "Net Profit Margin",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Profitability",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4382,
+    "name": "Revenue per Share",
+    "isCurrency": true,
+    "format": "ratio",
+    "category": "Per Share",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 9,
+    "name": "EPS",
+    "isCurrency": true,
+    "format": "ratio",
+    "category": "Per Share",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 8,
+    "name": "EPS Diluted",
+    "isCurrency": true,
+    "format": "ratio",
+    "category": "Per Share",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 26725,
+    "name": "FFO per Share",
+    "isCurrency": true,
+    "format": "ratio",
+    "category": "Per Share",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 26727,
+    "name": "Adjusted FFO per Share",
+    "isCurrency": true,
+    "format": "ratio",
+    "category": "Per Share",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4020,
+    "name": "Book Value per Share",
+    "isCurrency": true,
+    "format": "ratio",
+    "category": "Per Share",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4156,
+    "name": "Tangible Book Value per Share",
+    "isCurrency": true,
+    "format": "ratio",
+    "category": "Per Share",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4381,
+    "name": "Cash per Share",
+    "isCurrency": true,
+    "format": "ratio",
+    "category": "Per Share",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4371,
+    "name": "Total Employees",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Employees",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4051,
+    "name": "EBITDA",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Other",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4376,
+    "name": "Effective Tax Rate",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Profitability",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 100054,
+    "name": "Market Cap",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 100052,
+    "name": "Stock Price",
+    "isCurrency": true,
+    "format": "ratio",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 100060,
+    "name": "Total Enterprise Value (TEV)",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 3058,
+    "name": "DPS",
+    "isCurrency": true,
+    "format": "ratio",
+    "category": "Dividends",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4038,
+    "name": "Dividend Yield",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Dividends",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4383,
+    "name": "Diluted EPS 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4385,
+    "name": "Diluted EPS 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4386,
+    "name": "Diluted EPS 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4388,
+    "name": "Diluted EPS 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4424,
+    "name": "Levered Free Cash Flow 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4426,
+    "name": "Levered Free Cash Flow 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4427,
+    "name": "Levered Free Cash Flow 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4429,
+    "name": "Levered Free Cash Flow 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4303,
+    "name": "Non Performing Loans 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4325,
+    "name": "Non Performing Loans 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4336,
+    "name": "Non Performing Loans 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4358,
+    "name": "Non Performing Loans 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4304,
+    "name": "Non Performing Assets 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4326,
+    "name": "Non Performing Assets 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4337,
+    "name": "Non Performing Assets 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4359,
+    "name": "Non Performing Assets 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4305,
+    "name": "Average Interest Earning Assets 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4327,
+    "name": "Average Interest Earning Assets 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4338,
+    "name": "Average Interest Earning Assets 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4360,
+    "name": "Average Interest Earning Assets 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4306,
+    "name": "Average Interest Bearing Liabilities 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4328,
+    "name": "Average Interest Bearing Liabilities 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4339,
+    "name": "Average Interest Bearing Liabilities 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4361,
+    "name": "Average Interest Bearing Liabilities 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4307,
+    "name": "Total Equity 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4329,
+    "name": "Total Equity 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4340,
+    "name": "Total Equity 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4362,
+    "name": "Total Equity 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4389,
+    "name": "Accounts Receivable 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4391,
+    "name": "Accounts Receivable 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4392,
+    "name": "Accounts Receivable 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4394,
+    "name": "Accounts Receivable 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4395,
+    "name": "Inventory 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4397,
+    "name": "Inventory 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4398,
+    "name": "Inventory 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4400,
+    "name": "Inventory 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4401,
+    "name": "Tangible Book Value 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4403,
+    "name": "Tangible Book Value 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4404,
+    "name": "Tangible Book Value 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4406,
+    "name": "Tangible Book Value 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4407,
+    "name": "EBITA 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4409,
+    "name": "EBITA 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4410,
+    "name": "EBITA 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4412,
+    "name": "EBITA 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4413,
+    "name": "Normalized Net Income 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4415,
+    "name": "Normalized Net Income 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4416,
+    "name": "Normalized Net Income 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4418,
+    "name": "Normalized Net Income 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4430,
+    "name": "Unlevered Free Cash Flow 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4432,
+    "name": "Unlevered Free Cash Flow 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4433,
+    "name": "Unlevered Free Cash Flow 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4435,
+    "name": "Unlevered Free Cash Flow 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4194,
+    "name": "Revenue 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4220,
+    "name": "Revenue 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4233,
+    "name": "Revenue 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4259,
+    "name": "Revenue 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4195,
+    "name": "Gross Profit 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4221,
+    "name": "Gross Profit 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4234,
+    "name": "Gross Profit 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4260,
+    "name": "Gross Profit 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4196,
+    "name": "EBITDA 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4222,
+    "name": "EBITDA 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4235,
+    "name": "EBITDA 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4261,
+    "name": "EBITDA 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4197,
+    "name": "EBIT 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4223,
+    "name": "EBIT 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4236,
+    "name": "EBIT 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4262,
+    "name": "EBIT 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4198,
+    "name": "Earnings From Cont. Operations 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4224,
+    "name": "Earnings From Cont. Operations 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4237,
+    "name": "Earnings From Cont. Operations 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4263,
+    "name": "Earnings From Cont. Operations 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4199,
+    "name": "Net Income 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4225,
+    "name": "Net Income 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4238,
+    "name": "Net Income 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4264,
+    "name": "Net Income 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4200,
+    "name": "Diluted EPS Before Extra 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4226,
+    "name": "Diluted EPS Before Extra 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4239,
+    "name": "Diluted EPS Before Extra 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4265,
+    "name": "Diluted EPS Before Extra 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4201,
+    "name": "Net Property, Plant and Equip. 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4227,
+    "name": "Net Property, Plant and Equip. 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4240,
+    "name": "Net Property, Plant and Equip. 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4266,
+    "name": "Net Property, Plant and Equip. 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4202,
+    "name": "Common Equity 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4228,
+    "name": "Common Equity 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4241,
+    "name": "Common Equity 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4267,
+    "name": "Common Equity 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4203,
+    "name": "Total Assets 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4229,
+    "name": "Total Assets 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4242,
+    "name": "Total Assets 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4268,
+    "name": "Total Assets 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4204,
+    "name": "Cash From Operations 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4230,
+    "name": "Cash From Operations 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4243,
+    "name": "Cash From Operations 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4269,
+    "name": "Cash From Operations 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4205,
+    "name": "Capital Expenditures 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4231,
+    "name": "Capital Expenditures 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4244,
+    "name": "Capital Expenditures 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4270,
+    "name": "Capital Expenditures 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4206,
+    "name": "Dividend Per Share 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4232,
+    "name": "Dividend Per Share 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4245,
+    "name": "Dividend Per Share 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4271,
+    "name": "Dividend Per Share 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4297,
+    "name": "Net Interest Income 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4319,
+    "name": "Net Interest Income 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4330,
+    "name": "Net Interest Income 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4352,
+    "name": "Net Interest Income 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4298,
+    "name": "Non Interest Income 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4320,
+    "name": "Non Interest Income 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4331,
+    "name": "Non Interest Income 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4353,
+    "name": "Non Interest Income 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4299,
+    "name": "Provision For Loan Losses 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4321,
+    "name": "Provision For Loan Losses 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4332,
+    "name": "Provision For Loan Losses 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4354,
+    "name": "Provision For Loan Losses 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4300,
+    "name": "Gross Loans 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4322,
+    "name": "Gross Loans 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4333,
+    "name": "Gross Loans 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4355,
+    "name": "Gross Loans 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4302,
+    "name": "Net Loans 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4324,
+    "name": "Net Loans 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4335,
+    "name": "Net Loans 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4357,
+    "name": "Net Loans 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4301,
+    "name": "Allowance For Loan Losses 1Y Growth",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4323,
+    "name": "Allowance For Loan Losses 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4334,
+    "name": "Allowance For Loan Losses 5Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4356,
+    "name": "Allowance For Loan Losses 10Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4423,
+    "name": "Unlevered Free Cash Flow",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Free Cash Flow",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4422,
+    "name": "Levered Free Cash Flow",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Free Cash Flow",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "freeCashFlow",
+    "name": "Free Cash Flow",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Free Cash Flow",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "preTaxProfitMargin",
+    "name": "Pre-Tax Profit Margin",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Profitability",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "freeCashFlowMargin",
+    "name": "Free Cash Flow Margin",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Profitability",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "ocfToSales",
+    "name": "OCF / Sales",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Profitability",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "ocfToNetIncome",
+    "name": "OCF / Net Income",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Profitability",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "fcfToOcf",
+    "name": "FCF / OCF",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Profitability",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "fcfToNetIncome",
+    "name": "FCF / Net Income",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Profitability",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "fcfToEbitda",
+    "name": "FCF / EBITDA",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Profitability",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "payoutRatio",
+    "name": "Payout Ratio",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Dividends",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "operatingCycle",
+    "name": "Operating Cycle",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "cashRatio",
+    "name": "Cash Ratio",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "debtRatio",
+    "name": "Debt Ratio",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "assetToEquity",
+    "name": "Assets to Equity",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "cashFlowToDebtRatio",
+    "name": "Cash Flow to Debt Ratio",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "operatingCashFlowPerShare",
+    "name": "Operating Cash Flow per Share",
+    "isCurrency": true,
+    "format": "ratio",
+    "category": "Per Share",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "freeCashFlowPerShare",
+    "name": "Free Cash Flow per Share",
+    "isCurrency": true,
+    "format": "ratio",
+    "category": "Per Share",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "capExPerShare",
+    "name": "CapEx per Share",
+    "isCurrency": true,
+    "format": "ratio",
+    "category": "Per Share",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "revenuePerEmployee",
+    "name": "Revenue per Employee",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Employees",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "grossProfitPerEmployee",
+    "name": "Gross Profit per Employee",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Employees",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "operatingProfitPerEmployee",
+    "name": "Operating Profit per Employee",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Employees",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "netIncomePerEmployee",
+    "name": "Net Income per Employee",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Employees",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "freeCashFlowPerEmployee",
+    "name": "Free Cash Flow per Employee",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Employees",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "researchAndDevelopmentToRevenue",
+    "name": "R&D to Revenue",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Common Size",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "sgaToRevenue",
+    "name": "SG&A to Revenue",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Common Size",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "capExToOperatingCashFlow",
+    "name": "CapEx to OCF",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "capExToRevenue",
+    "name": "CapEx to Revenue",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "capExToDepreciation",
+    "name": "CapEx to Depreciation",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Capital Efficiency",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "stockBasedCompToRevenue",
+    "name": "Stock-based Comp to Revenue",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Common Size",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "longTermDebtToAssets",
+    "name": "Long-term Debt to Assets",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "intangiblesToTotalAssets",
+    "name": "Intangibles to Total Assets",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "netCurrentAssetValue",
+    "name": "Net Current Asset Value",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "nopat",
+    "name": "NOPAT",
+    "isCurrency": true,
+    "format": "number",
+    "category": "Free Cash Flow",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "goodwillToAssets",
+    "name": "Goodwill / Assets",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4034,
+    "name": "Debt / Equity",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4186,
+    "name": "Total Debt / Capitalization",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4187,
+    "name": "Long Term Debt / Capitalization",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4085,
+    "name": "Long-Term Debt / Equity",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4193,
+    "name": "Net Debt / EBITDA",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4189,
+    "name": "EBIT / Interest Expense",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4190,
+    "name": "EBITDA / Interest Expense",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 4191,
+    "name": "(EBITDA - Capex) / Interest Expense",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Financial Health",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "psRatio",
+    "name": "P/S",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "forwardPriceToSales",
+    "name": "Forward P/S",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Forward Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "priceToGrossProfit",
+    "name": "P/Gross Profit",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "peRatio",
+    "name": "P/E",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "forwardPE",
+    "name": "Forward P/E",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Forward Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "earningsYield",
+    "name": "Earnings Yield",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "forwardEarningsYield",
+    "name": "Forward Earnings Yield",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Forward Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "priceToOperatingCashFlow",
+    "name": "P/OCF",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "forwardPriceToOperatingCashFlow",
+    "name": "Forward P/OCF",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Forward Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "priceToFreeCashFlow",
+    "name": "P/FCF",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "fcfYield",
+    "name": "FCF Yield",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "forwardPriceToFreeCashFlow",
+    "name": "Forward P/FCF",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Forward Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "forwardFcfYield",
+    "name": "Forward FCF Yield",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Forward Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "priceToFFO",
+    "name": "P/FFO",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "forwardPriceToFFO",
+    "name": "Forward P/FFO",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Forward Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "priceToAdjustedFFO",
+    "name": "P/AFFO",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "forwardPriceToAdjustedFFO",
+    "name": "Forward P/AFFO",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Forward Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "priceToBook",
+    "name": "P/B",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "evToSales",
+    "name": "EV/Sales",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "forwardEvToSales",
+    "name": "Forward EV/Sales",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Forward Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "evToGrossProfit",
+    "name": "EV/Gross Profit",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "evToEbitda",
+    "name": "EV/EBITDA",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "forwardEvToEBITDA",
+    "name": "Forward EV/EBITDA",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Forward Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "evToEbit",
+    "name": "EV/EBIT",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "forwardEvToEBIT",
+    "name": "Forward EV/EBIT",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Forward Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "evToOperatingCashFlow",
+    "name": "EV/OCF",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "forwardEvToOCF",
+    "name": "Forward EV/OCF",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Forward Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "evToFreeCashFlow",
+    "name": "EV/FCF",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "forwardEvToFCF",
+    "name": "Forward EV/FCF",
+    "isCurrency": false,
+    "format": "ratio",
+    "category": "Forward Valuation",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "priceTargetsEstimateOneYearCAGR",
+    "name": "Price Targets Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "priceTargetsEstimateTwoYearCAGR",
+    "name": "Price Targets Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "priceTargetsEstimateThreeYearCAGR",
+    "name": "Price Targets Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "netIncome(GAAP)EstimateOneYearCAGR",
+    "name": "Net Income (GAAP) Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "netIncome(GAAP)EstimateTwoYearCAGR",
+    "name": "Net Income (GAAP) Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "netIncome(GAAP)EstimateThreeYearCAGR",
+    "name": "Net Income (GAAP) Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 100292,
+    "name": "EPS (GAAP) Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 100293,
+    "name": "EPS (GAAP) Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "ePS(GAAP)EstimateThreeYearCAGR",
+    "name": "EPS (GAAP) Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "netIncomeExclEstimateOneYearCAGR",
+    "name": "Net Income Excl Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "netIncomeExclEstimateTwoYearCAGR",
+    "name": "Net Income Excl Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "netIncomeExclEstimateThreeYearCAGR",
+    "name": "Net Income Excl Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "ePSExclEstimateOneYearCAGR",
+    "name": "EPS Excl Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "ePSExclEstimateTwoYearCAGR",
+    "name": "EPS Excl Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "ePSExclEstimateThreeYearCAGR",
+    "name": "EPS Excl Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "netIncomeNormalizedEstimateOneYearCAGR",
+    "name": "Net Income Normalized Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "netIncomeNormalizedEstimateTwoYearCAGR",
+    "name": "Net Income Normalized Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "netIncomeNormalizedEstimateThreeYearCAGR",
+    "name": "Net Income Normalized Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "ePSNormalizedEstimateOneYearCAGR",
+    "name": "EPS Normalized Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "ePSNormalizedEstimateTwoYearCAGR",
+    "name": "EPS Normalized Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "ePSNormalizedEstimateThreeYearCAGR",
+    "name": "EPS Normalized Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 100296,
+    "name": "Revenue Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 100297,
+    "name": "Revenue Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "revenueEstimateThreeYearCAGR",
+    "name": "Revenue Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 100300,
+    "name": "EBITDA Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 100301,
+    "name": "EBITDA Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "eBITDAEstimateThreeYearCAGR",
+    "name": "EBITDA Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "cashFlowPerShareEstimateOneYearCAGR",
+    "name": "Cash Flow per Share Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "cashFlowPerShareEstimateTwoYearCAGR",
+    "name": "Cash Flow per Share Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "cashFlowPerShareEstimateThreeYearCAGR",
+    "name": "Cash Flow per Share Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "eBITEstimateOneYearCAGR",
+    "name": "EBIT Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "eBITEstimateTwoYearCAGR",
+    "name": "EBIT Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "eBITEstimateThreeYearCAGR",
+    "name": "EBIT Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "eBTNormalizedEstimateOneYearCAGR",
+    "name": "EBT Normalized Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "eBTNormalizedEstimateTwoYearCAGR",
+    "name": "EBT Normalized Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "eBTNormalizedEstimateThreeYearCAGR",
+    "name": "EBT Normalized Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "eBTExclEstimateOneYearCAGR",
+    "name": "EBT Excl Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "eBTExclEstimateTwoYearCAGR",
+    "name": "EBT Excl Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "eBTExclEstimateThreeYearCAGR",
+    "name": "EBT Excl Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "eBTGAAPEstimateOneYearCAGR",
+    "name": "EBT GAAP Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "eBTGAAPEstimateTwoYearCAGR",
+    "name": "EBT GAAP Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "eBTGAAPEstimateThreeYearCAGR",
+    "name": "EBT GAAP Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "fFOEstimateOneYearCAGR",
+    "name": "FFO Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "fFOEstimateTwoYearCAGR",
+    "name": "FFO Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "fFOEstimateThreeYearCAGR",
+    "name": "FFO Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 100318,
+    "name": "FFO per Share Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": 100319,
+    "name": "FFO per Share Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "fFOPerShareEstimateThreeYearCAGR",
+    "name": "FFO per Share Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "aFFOEstimateOneYearCAGR",
+    "name": "AFFO Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "aFFOEstimateTwoYearCAGR",
+    "name": "AFFO Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "aFFOEstimateThreeYearCAGR",
+    "name": "AFFO Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "aFFOPerShareEstimateOneYearCAGR",
+    "name": "AFFO per Share Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "aFFOPerShareEstimateTwoYearCAGR",
+    "name": "AFFO per Share Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "aFFOPerShareEstimateThreeYearCAGR",
+    "name": "AFFO per Share Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "effectiveTaxRateEstimateOneYearCAGR",
+    "name": "Effective Tax Rate Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "effectiveTaxRateEstimateTwoYearCAGR",
+    "name": "Effective Tax Rate Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "effectiveTaxRateEstimateThreeYearCAGR",
+    "name": "Effective Tax Rate Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "depreciation&AmortizationEstimateOneYearCAGR",
+    "name": "Depreciation & Amortization Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "depreciation&AmortizationEstimateTwoYearCAGR",
+    "name": "Depreciation & Amortization Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "depreciation&AmortizationEstimateThreeYearCAGR",
+    "name": "Depreciation & Amortization Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "freeCashFlowEstimateOneYearCAGR",
+    "name": "Free Cash Flow Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "freeCashFlowEstimateTwoYearCAGR",
+    "name": "Free Cash Flow Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "freeCashFlowEstimateThreeYearCAGR",
+    "name": "Free Cash Flow Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "bookValuePerShareEstimateOneYearCAGR",
+    "name": "Book Value per Share Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "bookValuePerShareEstimateTwoYearCAGR",
+    "name": "Book Value per Share Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "bookValuePerShareEstimateThreeYearCAGR",
+    "name": "Book Value per Share Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "cashFromOperationsEstimateOneYearCAGR",
+    "name": "Cash From Operations Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "cashFromOperationsEstimateTwoYearCAGR",
+    "name": "Cash From Operations Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "cashFromOperationsEstimateThreeYearCAGR",
+    "name": "Cash From Operations Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "capExEstimateOneYearCAGR",
+    "name": "CapEx Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "capExEstimateTwoYearCAGR",
+    "name": "CapEx Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "capExEstimateThreeYearCAGR",
+    "name": "CapEx Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "distributableCashEstimateOneYearCAGR",
+    "name": "Distributable Cash Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "distributableCashEstimateTwoYearCAGR",
+    "name": "Distributable Cash Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "distributableCashEstimateThreeYearCAGR",
+    "name": "Distributable Cash Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "distributableCashPerShareEstimateOneYearCAGR",
+    "name": "Distributable Cash per Share Forward 1Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "distributableCashPerShareEstimateTwoYearCAGR",
+    "name": "Distributable Cash per Share Forward 2Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  },
+  {
+    "id": "distributableCashPerShareEstimateThreeYearCAGR",
+    "name": "Distributable Cash per Share Forward 3Y CAGR",
+    "isCurrency": false,
+    "format": "%",
+    "category": "Growth",
+    "statement": "Ratios",
+    "bold": null,
+    "underline": null
+  }
+]

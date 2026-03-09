@@ -1,0 +1,4 @@
+aiohttp==3.9.1
+playwright==1.40.0
+
+fastmcp>=0.1.0

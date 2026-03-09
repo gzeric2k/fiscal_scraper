@@ -1,0 +1,517 @@
+﻿id,name,isCurrency,format,category,statement,bold,underline
+112,Operating Revenues,True,number,,Income Statement,False,False
+1096,Cash And Equivalents,True,number,Assets,Balance Sheet,False,False
+2150,Net Income,True,number,Operating Activities,Cash Flow Statement,True,False
+357,Other Revenues,True,number,,Income Statement,False,False
+1069,Short Term Investments,True,number,Assets,Balance Sheet,False,False
+2171,Depreciation & Amortization,True,number,Operating Activities,Cash Flow Statement,False,False
+52,Finance Div. Revenues,True,number,,Income Statement,False,False
+1244,"Trading Asset Securities, Total",True,number,Assets,Balance Sheet,False,False
+2182,Amortization of Goodwill and Intangible Assets,True,number,Operating Activities,Cash Flow Statement,False,False
+70,Insurance Division Revenues,True,number,,Income Statement,False,False
+1002,Total Cash And Short Term Investments,True,number,Assets,Balance Sheet,True,False
+2031,"Impairment of Oil, Gas & Mineral Properties",True,number,Operating Activities,Cash Flow Statement,False,False
+104,"Gain (Loss) on Sale of Assets, Total",True,number,,Income Statement,False,False
+1021,"Accounts Receivable, Total",True,number,Assets,Balance Sheet,False,False
+2160,"Depreciation & Amortization, Total",True,number,Operating Activities,Cash Flow Statement,True,False
+106,"Gain (Loss) on Sale of Investment, Total",True,number,,Income Statement,False,False
+1206,Other Receivables,True,number,Assets,Balance Sheet,False,False
+2014,"Amortization of Deferred Charges, Total",True,number,Operating Activities,Cash Flow Statement,False,False
+110,Interest And Invest. Income,True,number,,Income Statement,False,False
+1048,Notes Receivable,True,number,Assets,Balance Sheet,False,False
+2107,Minority Interest in Earnings,True,number,Operating Activities,Cash Flow Statement,False,False
+2179,"Other Non-Cash Items, Total",True,number,Operating Activities,Cash Flow Statement,False,False
+90,"Other Revenues, Total",True,number,,Income Statement,False,False
+1001,Total Receivables,True,number,Assets,Balance Sheet,True,False
+2026,(Gain) Loss From Sale Of Asset,True,number,Investing Activities,Cash Flow Statement,False,False
+28,Total Revenues,True,number,,Income Statement,True,False
+1043,Inventory,True,number,Assets,Balance Sheet,False,False
+2090,(Gain) Loss on Sale of Investments,True,number,Investing Activities,Cash Flow Statement,False,False
+1,Cost Of Revenues,True,number,,Income Statement,False,False
+1212,Prepaid Expenses,True,number,Assets,Balance Sheet,False,False
+2019,Asset Writedown & Restructuring Costs,True,number,Operating Activities,Cash Flow Statement,False,False
+34,"Cost of Goods Sold, Total",True,number,,Income Statement,False,False
+1032,Finance Division Loans and Leases Current,True,number,Assets,Balance Sheet,False,False
+2033,Net (Increase) Decrease in Loans Originated / Sold - Operating,True,number,Operating Activities,Cash Flow Statement,False,False
+51,Finance Div. Operating Exp.,True,number,,Income Statement,False,False
+1029,"Finance Division Other Current Assets, Total",True,number,Assets,Balance Sheet,False,False
+2112,Provision for Credit Losses,True,number,Operating Activities,Cash Flow Statement,False,False
+69,"Insurance Division Operating Expenses, Total",True,number,,Income Statement,False,False
+1267,Other Current Assets,True,number,Assets,Balance Sheet,False,False
+2086,(Income) Loss On Equity Investments,True,number,Investing Activities,Cash Flow Statement,False,False
+50,Interest Expense - Finance Division,True,number,,Income Statement,False,False
+1185,Loans Held For Sale,True,number,Assets,Balance Sheet,False,False
+2127,Stock-Based Compensation,True,number,Operating Activities,Cash Flow Statement,False,False
+10,Gross Profit,True,number,,Income Statement,True,True
+4074,Gross Profit Margin,False,%,Profitability,Ratios,,
+1117,Deferred Tax Assets Current,True,number,Assets,Balance Sheet,False,False
+2135,Tax Benefit from Stock Options,True,number,Financing Activities,Cash Flow Statement,False,False
+23,Selling General & Admin Expenses,True,number,,Income Statement,False,False
+1104,Restricted Cash,True,number,Assets,Balance Sheet,False,False
+2111,Provision and Write-off of Bad Debts,True,number,Operating Activities,Cash Flow Statement,False,False
+102,"Selling General & Admin Expenses, Total",True,number,,Income Statement,False,False
+1055,"Other Current Assets, Total",True,number,Assets,Balance Sheet,False,False
+49,"Exploration / Drilling Costs, Total",True,number,,Income Statement,False,False
+1008,Total Current Assets,True,number,Assets,Balance Sheet,True,False
+2081,Net Cash From Discontinued Operations,True,number,Operating Activities,Cash Flow Statement,False,False
+95,Provision for Bad Debts,True,number,,Income Statement,False,False
+1169,Gross Property Plant And Equipment,True,number,Assets,Balance Sheet,False,False
+2047,"Other Operating Activities, Total",True,number,Operating Activities,Cash Flow Statement,False,False
+101,Stock-Based Compensation,True,number,,Income Statement,False,False
+1075,Accumulated Depreciation,True,number,Assets,Balance Sheet,False,False
+2010,Change in Net Operating Assets,True,number,Operating Activities,Cash Flow Statement,False,False
+96,Pre-Opening Costs,True,number,,Income Statement,False,False
+1004,Net Property Plant And Equipment,True,number,Assets,Balance Sheet,True,False
+2134,Change in Trading Asset Securities,True,number,Operating Activities,Cash Flow Statement,False,False
+100,R&D Expenses,True,number,,Income Statement,False,False
+1054,Long-term Investments,True,number,Assets,Balance Sheet,False,False
+2018,Change In Accounts Receivable,True,number,Operating Activities,Cash Flow Statement,False,False
+2,"Depreciation & Amortization, Total",True,number,,Income Statement,False,False
+1171,Goodwill,True,number,Assets,Balance Sheet,False,False
+2099,Change In Inventories,True,number,Operating Activities,Cash Flow Statement,False,False
+41,Depreciation & Amortization,True,number,,Income Statement,False,False
+1040,"Other Intangibles, Total",True,number,Assets,Balance Sheet,False,False
+2017,Change In Accounts Payable,True,number,Operating Activities,Cash Flow Statement,False,False
+31,Amortization of Goodwill and Intangible Assets,True,number,,Income Statement,False,False
+1033,Finance Division Loans and Leases Long-Term,True,number,Assets,Balance Sheet,False,False
+2139,Change in Unearned Revenues,True,number,Operating Activities,Cash Flow Statement,False,False
+71,"Impairment of Oil, Gas & Mineral Properties",True,number,,Income Statement,False,False
+1034,"Finance Division Other Long-Term Assets, Total",True,number,Assets,Balance Sheet,False,False
+2101,Change In Income Taxes,True,number,Operating Activities,Cash Flow Statement,False,False
+260,Other Operating Expenses,True,number,,Income Statement,False,False
+1272,"Other Assets, Total",True,number,Assets,Balance Sheet,False,False
+2084,Change In Deferred Taxes,True,number,Operating Activities,Cash Flow Statement,False,False
+380,"Other Operating Expenses, Total",True,number,,Income Statement,False,False
+1088,Accounts Receivable Long-Term,True,number,Assets,Balance Sheet,False,False
+2045,Change in Other Net Operating Assets,True,number,Operating Activities,Cash Flow Statement,False,False
+21,Operating Income,True,number,,Income Statement,True,True
+4053,Operating Margin,False,%,Profitability,Ratios,,
+1050,Loans Receivable Long-Term,True,number,Assets,Balance Sheet,False,False
+2006,Cash from Operations,True,number,Operating Activities,Cash Flow Statement,True,True
+82,"Interest Expense, Total",True,number,,Income Statement,False,False
+1026,Deferred Tax Assets Long-Term,True,number,Assets,Balance Sheet,False,False
+2021,Capital Expenditure,True,number,Investing Activities,Cash Flow Statement,False,False
+65,Interest And Investment Income,True,number,,Income Statement,False,False
+1025,Deferred Charges Long-Term,True,number,Assets,Balance Sheet,False,False
+2042,"Sale of Property, Plant, and Equipment",True,number,Investing Activities,Cash Flow Statement,False,False
+368,Net Interest Expenses,True,number,,Income Statement,False,False
+1060,"Other Long-Term Assets, Total",True,number,Assets,Balance Sheet,False,False
+2057,Cash Acquisitions,True,number,Investing Activities,Cash Flow Statement,False,False
+371,"Other Non Operating Expenses, Total",True,number,,Income Statement,False,False
+1007,Total Assets,True,number,Assets,Balance Sheet,True,True
+2077,Divestitures,True,number,Investing Activities,Cash Flow Statement,False,False
+47,Income (Loss) On Equity Invest.,True,number,,Income Statement,False,False
+1018,"Accounts Payable, Total",True,number,Liabilities,Balance Sheet,False,False
+2177,Other Investing Activities,True,number,Investing Activities,Cash Flow Statement,False,False
+38,Currency Exchange Gains (Loss),True,number,,Income Statement,False,False
+1016,"Accrued Expenses, Total",True,number,Liabilities,Balance Sheet,False,False
+2040,Sale (Purchase) of Real Estate properties,True,number,Investing Activities,Cash Flow Statement,False,False
+85,Other Non Operating Income (Expenses),True,number,,Income Statement,False,False
+1046,Short-term Borrowings,True,number,Liabilities,Balance Sheet,False,False
+2029,Sale (Purchase) of Intangible assets,True,number,Investing Activities,Cash Flow Statement,False,False
+4,"EBT, Excl. Unusual Items",True,number,,Income Statement,True,True
+1279,Current Portion of Long-Term Debt / Leases,True,number,Liabilities,Balance Sheet,False,False
+2027,"Investment in Marketable and Equity Securities, Total",True,number,Investing Activities,Cash Flow Statement,False,False
+363,Merger & Restructuring Charges,True,number,,Income Statement,False,False
+1297,Current Portion of Long-Term Debt,True,number,Liabilities,Balance Sheet,False,False
+2032,Net (Increase) Decrease in Loans Originated / Sold - Investing,True,number,Investing Activities,Cash Flow Statement,False,False
+98,Restructuring Charges,True,number,,Income Statement,False,False
+1090,Current Portion of Leases,True,number,Liabilities,Balance Sheet,False,False
+2051,"Other Investing Activities, Total",True,number,Investing Activities,Cash Flow Statement,False,False
+80,Merger & Related Restructuring Charges,True,number,,Income Statement,False,False
+1030,Finance Division Debt Current,True,number,Liabilities,Balance Sheet,False,False
+2005,Cash from Investing,True,number,Investing Activities,Cash Flow Statement,True,True
+209,Impairment of Goodwill,True,number,,Income Statement,False,False
+1031,"Finance Division Other Current Liabilities, Total",True,number,Liabilities,Balance Sheet,False,False
+2043,"Short Term Debt Issued, Total",True,number,Financing Activities,Cash Flow Statement,False,False
+62,Gain (Loss) On Sale Of Investments,True,number,,Income Statement,False,False
+1269,"Other Current Liabilities, Total",True,number,Liabilities,Balance Sheet,False,False
+2034,"Long-Term Debt Issued, Total",True,number,Financing Activities,Cash Flow Statement,False,False
+56,Gain (Loss) On Sale Of Assets,True,number,,Income Statement,False,False
+1094,Current Income Taxes Payable,True,number,Liabilities,Balance Sheet,False,False
+2161,Total Debt Issued,True,number,Financing Activities,Cash Flow Statement,False,False
+374,"Other Unusual Items, Total",True,number,,Income Statement,False,False
+1074,"Unearned Revenue Current, Total",True,number,Liabilities,Balance Sheet,False,False
+2044,"Short Term Debt Repaid, Total",True,number,Financing Activities,Cash Flow Statement,False,False
+32,Asset Writedown,True,number,,Income Statement,False,False
+1119,Deferred Tax Liability Current,True,number,Liabilities,Balance Sheet,False,False
+2036,"Long-Term Debt Repaid, Total",True,number,Financing Activities,Cash Flow Statement,False,False
+72,In Process R&D Expenses,True,number,,Income Statement,False,False
+1057,Other Current Liabilities,True,number,Liabilities,Balance Sheet,False,False
+2166,Total Debt Repaid,True,number,Financing Activities,Cash Flow Statement,False,False
+73,Insurance Settlements,True,number,,Income Statement,False,False
+1009,Total Current Liabilities,True,number,Liabilities,Balance Sheet,True,False
+2169,Issuance of Common Stock,True,number,Financing Activities,Cash Flow Statement,False,False
+77,Legal Settlements,True,number,,Income Statement,False,False
+1049,Long-Term Debt,True,number,Liabilities,Balance Sheet,False,False
+2164,Repurchase of Common Stock,True,number,Financing Activities,Cash Flow Statement,False,False
+87,Other Unusual Items,True,number,,Income Statement,False,False
+1183,Long-Term Leases,True,number,Liabilities,Balance Sheet,False,False
+2181,Issuance of Preferred Stock,True,number,Financing Activities,Cash Flow Statement,False,False
+139,"EBT, Incl. Unusual Items",True,number,,Income Statement,True,True
+2172,Repurchase of Preferred Stock,True,number,Financing Activities,Cash Flow Statement,False,False
+75,Income Tax Expense,True,number,,Income Statement,False,False
+1035,Finance Division Debt Non Current,True,number,Liabilities,Balance Sheet,False,False
+2074,Common Dividends Paid,True,number,Financing Activities,Cash Flow Statement,False,False
+7,Earnings From Continuing Operations,True,number,,Income Statement,True,True
+1036,"Finance Division Other Non Current Liabilities, Total",True,number,Liabilities,Balance Sheet,False,False
+2116,Preferred Dividends Paid,True,number,Financing Activities,Cash Flow Statement,False,False
+40,Earnings Of Discontinued Operations,True,number,,Income Statement,False,False
+1282,"Other Liabilities, Total",True,number,Liabilities,Balance Sheet,False,False
+2072,Common & Preferred Stock Dividends Paid,True,number,Financing Activities,Cash Flow Statement,False,False
+42,Extraordinary Item & Accounting Change,True,number,,Income Statement,False,False
+1256,Unearned Revenue Non Current,True,number,Liabilities,Balance Sheet,False,False
+2022,Common & Preferred Stock Dividends Paid,True,number,Financing Activities,Cash Flow Statement,False,False
+1213,Pension & Other Post Retirement Benefits,True,number,Liabilities,Balance Sheet,False,False
+2175,Other Financing Activities,True,number,Financing Activities,Cash Flow Statement,False,False
+83,Minority Interest,True,number,,Income Statement,False,False
+1027,Deferred Tax Liability Non Current,True,number,Liabilities,Balance Sheet,False,False
+2041,Special Dividend Paid,True,number,Financing Activities,Cash Flow Statement,False,False
+15,Net Income,True,number,,Income Statement,True,True
+1062,Other Non Current Liabilities,True,number,Liabilities,Balance Sheet,False,False
+2050,"Other Financing Activities, Total",True,number,Financing Activities,Cash Flow Statement,False,False
+97,Preferred Dividend and Other Adjustments,True,number,,Income Statement,False,False
+1276,Total Liabilities,True,number,Liabilities,Balance Sheet,True,True
+2004,Cash from Financing,True,number,Financing Activities,Cash Flow Statement,True,True
+16,Net Income to Common Incl Extra Items,True,number,,Income Statement,False,False
+1217,Preferred Stock Redeemable,True,number,Equity,Balance Sheet,False,False
+2144,Foreign Exchange Rate Adjustments,True,number,Other,Cash Flow Statement,False,False
+379,Net Income to Common Excl. Extra Items,True,number,,Income Statement,False,False
+1216,Preferred Stock Non Redeemable,True,number,Equity,Balance Sheet,False,False
+2149,Miscellaneous Cash Flow Adjustments,True,number,Other,Cash Flow Statement,False,False
+1214,Preferred Stock Convertible,True,number,Equity,Balance Sheet,False,False
+2093,Net Change in Cash,True,number,Free Cash Flow,Cash Flow Statement,False,False
+1065,Preferred Stock - Others,True,number,Equity,Balance Sheet,False,False
+1005,Total Preferred Equity,True,number,Equity,Balance Sheet,True,False
+1270,Common Stock & APIC,True,number,Equity,Balance Sheet,False,False
+1103,"Common Stock, Total",True,number,Equity,Balance Sheet,False,False
+1084,Additional Paid In Capital,True,number,Equity,Balance Sheet,False,False
+1222,Retained Earnings,True,number,Equity,Balance Sheet,False,False
+1281,Treasury Stock & Other,True,number,Equity,Balance Sheet,False,False
+1248,Treasury Stock,True,number,Equity,Balance Sheet,False,False
+1028,Comprehensive Income and Other,True,number,Equity,Balance Sheet,False,False
+1006,Total Common Equity,True,number,Equity,Balance Sheet,True,False
+1052,Minority Interest,True,number,Equity,Balance Sheet,False,False
+1275,Total Equity,True,number,Equity,Balance Sheet,True,True
+1013,Total Liabilities And Equity,True,number,Equity,Balance Sheet,True,False
+returnOnInvestedCapital,Return on Invested Capital,False,%,Capital Efficiency,Ratios,,
+returnOnAssets,Return on Assets,False,%,Capital Efficiency,Ratios,,
+returnOnEquity,Return on Equity,False,%,Capital Efficiency,Ratios,,
+4363,Return on Total Capital,False,%,Capital Efficiency,Ratios,,
+returnOnCapitalEmployed,Return on Capital Employed,False,%,Capital Efficiency,Ratios,,
+returnOnTangibleAssets,Return on Tangible Assets,False,%,Capital Efficiency,Ratios,,
+buybackYield,Buyback Yield,False,%,Buyback,Ratios,,
+debtPaydownYield,Debt Paydown Yield,False,%,Buyback,Ratios,,
+shareholderYield,Shareholder Yield,False,%,Buyback,Ratios,,
+4001,Receivables Turnover,False,ratio,Capital Efficiency,Ratios,,
+4042,Days Sales Outstanding,False,ratio,Capital Efficiency,Ratios,,
+payablesTurnover,Payables Turnover,False,ratio,Capital Efficiency,Ratios,,
+4183,Days Payables Outstanding,False,ratio,Capital Efficiency,Ratios,,
+4082,Inventory Turnover,False,ratio,Capital Efficiency,Ratios,,
+4035,Days Inventory Outstanding,False,ratio,Capital Efficiency,Ratios,,
+4184,Cash Conversion Cycle,False,ratio,Capital Efficiency,Ratios,,
+4177,Asset Turnover,False,ratio,Capital Efficiency,Ratios,,
+4066,Fixed Asset Turnover,False,ratio,Capital Efficiency,Ratios,,
+4173,Total Debt,True,number,Financial Health,Ratios,,
+4364,Net Debt,True,number,Financial Health,Ratios,,
+24152,Total Shares Outstanding,False,number,Other,Ratios,,
+3217,Weighted Avg. Shares Outstanding,False,number,Other,Ratios,,
+342,Weighted Avg. Shares Outstanding Dil,False,number,Other,Ratios,,
+4030,Current Ratio,False,ratio,Financial Health,Ratios,,
+4121,Quick Ratio,False,ratio,Financial Health,Ratios,,
+4047,EBITDA Margin,False,%,Profitability,Ratios,,
+4094,Net Profit Margin,False,%,Profitability,Ratios,,
+4382,Revenue per Share,True,ratio,Per Share,Ratios,,
+9,EPS,True,ratio,Per Share,Ratios,,
+8,EPS Diluted,True,ratio,Per Share,Ratios,,
+26725,FFO per Share,True,ratio,Per Share,Ratios,,
+26727,Adjusted FFO per Share,True,ratio,Per Share,Ratios,,
+4020,Book Value per Share,True,ratio,Per Share,Ratios,,
+4156,Tangible Book Value per Share,True,ratio,Per Share,Ratios,,
+4381,Cash per Share,True,ratio,Per Share,Ratios,,
+4371,Total Employees,False,ratio,Employees,Ratios,,
+4051,EBITDA,True,number,Other,Ratios,,
+4376,Effective Tax Rate,False,%,Profitability,Ratios,,
+100054,Market Cap,True,number,Valuation,Ratios,,
+100052,Stock Price,True,ratio,Valuation,Ratios,,
+100060,Total Enterprise Value (TEV),True,number,Valuation,Ratios,,
+3058,DPS,True,ratio,Dividends,Ratios,,
+4038,Dividend Yield,False,%,Dividends,Ratios,,
+4383,Diluted EPS 1Y Growth,False,%,Growth,Ratios,,
+4385,Diluted EPS 3Y CAGR,False,%,Growth,Ratios,,
+4386,Diluted EPS 5Y CAGR,False,%,Growth,Ratios,,
+4388,Diluted EPS 10Y CAGR,False,%,Growth,Ratios,,
+4424,Levered Free Cash Flow 1Y Growth,False,%,Growth,Ratios,,
+4426,Levered Free Cash Flow 3Y CAGR,False,%,Growth,Ratios,,
+4427,Levered Free Cash Flow 5Y CAGR,False,%,Growth,Ratios,,
+4429,Levered Free Cash Flow 10Y CAGR,False,%,Growth,Ratios,,
+4303,Non Performing Loans 1Y Growth,False,%,Growth,Ratios,,
+4325,Non Performing Loans 3Y CAGR,False,%,Growth,Ratios,,
+4336,Non Performing Loans 5Y CAGR,False,%,Growth,Ratios,,
+4358,Non Performing Loans 10Y CAGR,False,%,Growth,Ratios,,
+4304,Non Performing Assets 1Y Growth,False,%,Growth,Ratios,,
+4326,Non Performing Assets 3Y CAGR,False,%,Growth,Ratios,,
+4337,Non Performing Assets 5Y CAGR,False,%,Growth,Ratios,,
+4359,Non Performing Assets 10Y CAGR,False,%,Growth,Ratios,,
+4305,Average Interest Earning Assets 1Y Growth,False,%,Growth,Ratios,,
+4327,Average Interest Earning Assets 3Y CAGR,False,%,Growth,Ratios,,
+4338,Average Interest Earning Assets 5Y CAGR,False,%,Growth,Ratios,,
+4360,Average Interest Earning Assets 10Y CAGR,False,%,Growth,Ratios,,
+4306,Average Interest Bearing Liabilities 1Y Growth,False,%,Growth,Ratios,,
+4328,Average Interest Bearing Liabilities 3Y CAGR,False,%,Growth,Ratios,,
+4339,Average Interest Bearing Liabilities 5Y CAGR,False,%,Growth,Ratios,,
+4361,Average Interest Bearing Liabilities 10Y CAGR,False,%,Growth,Ratios,,
+4307,Total Equity 1Y Growth,False,%,Growth,Ratios,,
+4329,Total Equity 3Y CAGR,False,%,Growth,Ratios,,
+4340,Total Equity 5Y CAGR,False,%,Growth,Ratios,,
+4362,Total Equity 10Y CAGR,False,%,Growth,Ratios,,
+4389,Accounts Receivable 1Y Growth,False,%,Growth,Ratios,,
+4391,Accounts Receivable 3Y CAGR,False,%,Growth,Ratios,,
+4392,Accounts Receivable 5Y CAGR,False,%,Growth,Ratios,,
+4394,Accounts Receivable 10Y CAGR,False,%,Growth,Ratios,,
+4395,Inventory 1Y Growth,False,%,Growth,Ratios,,
+4397,Inventory 3Y CAGR,False,%,Growth,Ratios,,
+4398,Inventory 5Y CAGR,False,%,Growth,Ratios,,
+4400,Inventory 10Y CAGR,False,%,Growth,Ratios,,
+4401,Tangible Book Value 1Y Growth,False,%,Growth,Ratios,,
+4403,Tangible Book Value 3Y CAGR,False,%,Growth,Ratios,,
+4404,Tangible Book Value 5Y CAGR,False,%,Growth,Ratios,,
+4406,Tangible Book Value 10Y CAGR,False,%,Growth,Ratios,,
+4407,EBITA 1Y Growth,False,%,Growth,Ratios,,
+4409,EBITA 3Y CAGR,False,%,Growth,Ratios,,
+4410,EBITA 5Y CAGR,False,%,Growth,Ratios,,
+4412,EBITA 10Y CAGR,False,%,Growth,Ratios,,
+4413,Normalized Net Income 1Y Growth,False,%,Growth,Ratios,,
+4415,Normalized Net Income 3Y CAGR,False,%,Growth,Ratios,,
+4416,Normalized Net Income 5Y CAGR,False,%,Growth,Ratios,,
+4418,Normalized Net Income 10Y CAGR,False,%,Growth,Ratios,,
+4430,Unlevered Free Cash Flow 1Y Growth,False,%,Growth,Ratios,,
+4432,Unlevered Free Cash Flow 3Y CAGR,False,%,Growth,Ratios,,
+4433,Unlevered Free Cash Flow 5Y CAGR,False,%,Growth,Ratios,,
+4435,Unlevered Free Cash Flow 10Y CAGR,False,%,Growth,Ratios,,
+4194,Revenue 1Y Growth,False,%,Growth,Ratios,,
+4220,Revenue 3Y CAGR,False,%,Growth,Ratios,,
+4233,Revenue 5Y CAGR,False,%,Growth,Ratios,,
+4259,Revenue 10Y CAGR,False,%,Growth,Ratios,,
+4195,Gross Profit 1Y Growth,False,%,Growth,Ratios,,
+4221,Gross Profit 3Y CAGR,False,%,Growth,Ratios,,
+4234,Gross Profit 5Y CAGR,False,%,Growth,Ratios,,
+4260,Gross Profit 10Y CAGR,False,%,Growth,Ratios,,
+4196,EBITDA 1Y Growth,False,%,Growth,Ratios,,
+4222,EBITDA 3Y CAGR,False,%,Growth,Ratios,,
+4235,EBITDA 5Y CAGR,False,%,Growth,Ratios,,
+4261,EBITDA 10Y CAGR,False,%,Growth,Ratios,,
+4197,EBIT 1Y Growth,False,%,Growth,Ratios,,
+4223,EBIT 3Y CAGR,False,%,Growth,Ratios,,
+4236,EBIT 5Y CAGR,False,%,Growth,Ratios,,
+4262,EBIT 10Y CAGR,False,%,Growth,Ratios,,
+4198,Earnings From Cont. Operations 1Y Growth,False,%,Growth,Ratios,,
+4224,Earnings From Cont. Operations 3Y CAGR,False,%,Growth,Ratios,,
+4237,Earnings From Cont. Operations 5Y CAGR,False,%,Growth,Ratios,,
+4263,Earnings From Cont. Operations 10Y CAGR,False,%,Growth,Ratios,,
+4199,Net Income 1Y Growth,False,%,Growth,Ratios,,
+4225,Net Income 3Y CAGR,False,%,Growth,Ratios,,
+4238,Net Income 5Y CAGR,False,%,Growth,Ratios,,
+4264,Net Income 10Y CAGR,False,%,Growth,Ratios,,
+4200,Diluted EPS Before Extra 1Y Growth,False,%,Growth,Ratios,,
+4226,Diluted EPS Before Extra 3Y CAGR,False,%,Growth,Ratios,,
+4239,Diluted EPS Before Extra 5Y CAGR,False,%,Growth,Ratios,,
+4265,Diluted EPS Before Extra 10Y CAGR,False,%,Growth,Ratios,,
+4201,"Net Property, Plant and Equip. 1Y Growth",False,%,Growth,Ratios,,
+4227,"Net Property, Plant and Equip. 3Y CAGR",False,%,Growth,Ratios,,
+4240,"Net Property, Plant and Equip. 5Y CAGR",False,%,Growth,Ratios,,
+4266,"Net Property, Plant and Equip. 10Y CAGR",False,%,Growth,Ratios,,
+4202,Common Equity 1Y Growth,False,%,Growth,Ratios,,
+4228,Common Equity 3Y CAGR,False,%,Growth,Ratios,,
+4241,Common Equity 5Y CAGR,False,%,Growth,Ratios,,
+4267,Common Equity 10Y CAGR,False,%,Growth,Ratios,,
+4203,Total Assets 1Y Growth,False,%,Growth,Ratios,,
+4229,Total Assets 3Y CAGR,False,%,Growth,Ratios,,
+4242,Total Assets 5Y CAGR,False,%,Growth,Ratios,,
+4268,Total Assets 10Y CAGR,False,%,Growth,Ratios,,
+4204,Cash From Operations 1Y Growth,False,%,Growth,Ratios,,
+4230,Cash From Operations 3Y CAGR,False,%,Growth,Ratios,,
+4243,Cash From Operations 5Y CAGR,False,%,Growth,Ratios,,
+4269,Cash From Operations 10Y CAGR,False,%,Growth,Ratios,,
+4205,Capital Expenditures 1Y Growth,False,%,Growth,Ratios,,
+4231,Capital Expenditures 3Y CAGR,False,%,Growth,Ratios,,
+4244,Capital Expenditures 5Y CAGR,False,%,Growth,Ratios,,
+4270,Capital Expenditures 10Y CAGR,False,%,Growth,Ratios,,
+4206,Dividend Per Share 1Y Growth,False,%,Growth,Ratios,,
+4232,Dividend Per Share 3Y CAGR,False,%,Growth,Ratios,,
+4245,Dividend Per Share 5Y CAGR,False,%,Growth,Ratios,,
+4271,Dividend Per Share 10Y CAGR,False,%,Growth,Ratios,,
+4297,Net Interest Income 1Y Growth,False,%,Growth,Ratios,,
+4319,Net Interest Income 3Y CAGR,False,%,Growth,Ratios,,
+4330,Net Interest Income 5Y CAGR,False,%,Growth,Ratios,,
+4352,Net Interest Income 10Y CAGR,False,%,Growth,Ratios,,
+4298,Non Interest Income 1Y Growth,False,%,Growth,Ratios,,
+4320,Non Interest Income 3Y CAGR,False,%,Growth,Ratios,,
+4331,Non Interest Income 5Y CAGR,False,%,Growth,Ratios,,
+4353,Non Interest Income 10Y CAGR,False,%,Growth,Ratios,,
+4299,Provision For Loan Losses 1Y Growth,False,%,Growth,Ratios,,
+4321,Provision For Loan Losses 3Y CAGR,False,%,Growth,Ratios,,
+4332,Provision For Loan Losses 5Y CAGR,False,%,Growth,Ratios,,
+4354,Provision For Loan Losses 10Y CAGR,False,%,Growth,Ratios,,
+4300,Gross Loans 1Y Growth,False,%,Growth,Ratios,,
+4322,Gross Loans 3Y CAGR,False,%,Growth,Ratios,,
+4333,Gross Loans 5Y CAGR,False,%,Growth,Ratios,,
+4355,Gross Loans 10Y CAGR,False,%,Growth,Ratios,,
+4302,Net Loans 1Y Growth,False,%,Growth,Ratios,,
+4324,Net Loans 3Y CAGR,False,%,Growth,Ratios,,
+4335,Net Loans 5Y CAGR,False,%,Growth,Ratios,,
+4357,Net Loans 10Y CAGR,False,%,Growth,Ratios,,
+4301,Allowance For Loan Losses 1Y Growth,False,%,Growth,Ratios,,
+4323,Allowance For Loan Losses 3Y CAGR,False,%,Growth,Ratios,,
+4334,Allowance For Loan Losses 5Y CAGR,False,%,Growth,Ratios,,
+4356,Allowance For Loan Losses 10Y CAGR,False,%,Growth,Ratios,,
+4423,Unlevered Free Cash Flow,True,number,Free Cash Flow,Ratios,,
+4422,Levered Free Cash Flow,True,number,Free Cash Flow,Ratios,,
+freeCashFlow,Free Cash Flow,True,number,Free Cash Flow,Ratios,,
+preTaxProfitMargin,Pre-Tax Profit Margin,False,%,Profitability,Ratios,,
+freeCashFlowMargin,Free Cash Flow Margin,False,%,Profitability,Ratios,,
+ocfToSales,OCF / Sales,False,%,Profitability,Ratios,,
+ocfToNetIncome,OCF / Net Income,False,%,Profitability,Ratios,,
+fcfToOcf,FCF / OCF,False,%,Profitability,Ratios,,
+fcfToNetIncome,FCF / Net Income,False,%,Profitability,Ratios,,
+fcfToEbitda,FCF / EBITDA,False,%,Profitability,Ratios,,
+payoutRatio,Payout Ratio,False,%,Dividends,Ratios,,
+operatingCycle,Operating Cycle,False,ratio,Capital Efficiency,Ratios,,
+cashRatio,Cash Ratio,False,ratio,Financial Health,Ratios,,
+debtRatio,Debt Ratio,False,ratio,Financial Health,Ratios,,
+assetToEquity,Assets to Equity,False,ratio,Financial Health,Ratios,,
+cashFlowToDebtRatio,Cash Flow to Debt Ratio,False,ratio,Financial Health,Ratios,,
+operatingCashFlowPerShare,Operating Cash Flow per Share,True,ratio,Per Share,Ratios,,
+freeCashFlowPerShare,Free Cash Flow per Share,True,ratio,Per Share,Ratios,,
+capExPerShare,CapEx per Share,True,ratio,Per Share,Ratios,,
+revenuePerEmployee,Revenue per Employee,True,number,Employees,Ratios,,
+grossProfitPerEmployee,Gross Profit per Employee,True,number,Employees,Ratios,,
+operatingProfitPerEmployee,Operating Profit per Employee,True,number,Employees,Ratios,,
+netIncomePerEmployee,Net Income per Employee,True,number,Employees,Ratios,,
+freeCashFlowPerEmployee,Free Cash Flow per Employee,True,number,Employees,Ratios,,
+researchAndDevelopmentToRevenue,R&D to Revenue,False,%,Common Size,Ratios,,
+sgaToRevenue,SG&A to Revenue,False,%,Common Size,Ratios,,
+capExToOperatingCashFlow,CapEx to OCF,False,ratio,Capital Efficiency,Ratios,,
+capExToRevenue,CapEx to Revenue,False,ratio,Capital Efficiency,Ratios,,
+capExToDepreciation,CapEx to Depreciation,False,ratio,Capital Efficiency,Ratios,,
+stockBasedCompToRevenue,Stock-based Comp to Revenue,False,%,Common Size,Ratios,,
+longTermDebtToAssets,Long-term Debt to Assets,False,ratio,Financial Health,Ratios,,
+intangiblesToTotalAssets,Intangibles to Total Assets,False,%,Financial Health,Ratios,,
+netCurrentAssetValue,Net Current Asset Value,True,number,Financial Health,Ratios,,
+nopat,NOPAT,True,number,Free Cash Flow,Ratios,,
+goodwillToAssets,Goodwill / Assets,False,%,Financial Health,Ratios,,
+4034,Debt / Equity,False,ratio,Financial Health,Ratios,,
+4186,Total Debt / Capitalization,False,ratio,Financial Health,Ratios,,
+4187,Long Term Debt / Capitalization,False,ratio,Financial Health,Ratios,,
+4085,Long-Term Debt / Equity,False,ratio,Financial Health,Ratios,,
+4193,Net Debt / EBITDA,False,ratio,Financial Health,Ratios,,
+4189,EBIT / Interest Expense,False,ratio,Financial Health,Ratios,,
+4190,EBITDA / Interest Expense,False,ratio,Financial Health,Ratios,,
+4191,(EBITDA - Capex) / Interest Expense,False,ratio,Financial Health,Ratios,,
+psRatio,P/S,False,ratio,Valuation,Ratios,,
+forwardPriceToSales,Forward P/S,False,ratio,Forward Valuation,Ratios,,
+priceToGrossProfit,P/Gross Profit,False,ratio,Valuation,Ratios,,
+peRatio,P/E,False,ratio,Valuation,Ratios,,
+forwardPE,Forward P/E,False,ratio,Forward Valuation,Ratios,,
+earningsYield,Earnings Yield,False,%,Valuation,Ratios,,
+forwardEarningsYield,Forward Earnings Yield,False,%,Forward Valuation,Ratios,,
+priceToOperatingCashFlow,P/OCF,False,ratio,Valuation,Ratios,,
+forwardPriceToOperatingCashFlow,Forward P/OCF,False,ratio,Forward Valuation,Ratios,,
+priceToFreeCashFlow,P/FCF,False,ratio,Valuation,Ratios,,
+fcfYield,FCF Yield,False,%,Valuation,Ratios,,
+forwardPriceToFreeCashFlow,Forward P/FCF,False,ratio,Forward Valuation,Ratios,,
+forwardFcfYield,Forward FCF Yield,False,%,Forward Valuation,Ratios,,
+priceToFFO,P/FFO,False,ratio,Valuation,Ratios,,
+forwardPriceToFFO,Forward P/FFO,False,ratio,Forward Valuation,Ratios,,
+priceToAdjustedFFO,P/AFFO,False,ratio,Valuation,Ratios,,
+forwardPriceToAdjustedFFO,Forward P/AFFO,False,ratio,Forward Valuation,Ratios,,
+priceToBook,P/B,False,ratio,Valuation,Ratios,,
+evToSales,EV/Sales,False,ratio,Valuation,Ratios,,
+forwardEvToSales,Forward EV/Sales,False,ratio,Forward Valuation,Ratios,,
+evToGrossProfit,EV/Gross Profit,False,ratio,Valuation,Ratios,,
+evToEbitda,EV/EBITDA,False,ratio,Valuation,Ratios,,
+forwardEvToEBITDA,Forward EV/EBITDA,False,ratio,Forward Valuation,Ratios,,
+evToEbit,EV/EBIT,False,ratio,Valuation,Ratios,,
+forwardEvToEBIT,Forward EV/EBIT,False,ratio,Forward Valuation,Ratios,,
+evToOperatingCashFlow,EV/OCF,False,ratio,Valuation,Ratios,,
+forwardEvToOCF,Forward EV/OCF,False,ratio,Forward Valuation,Ratios,,
+evToFreeCashFlow,EV/FCF,False,ratio,Valuation,Ratios,,
+forwardEvToFCF,Forward EV/FCF,False,ratio,Forward Valuation,Ratios,,
+priceTargetsEstimateOneYearCAGR,Price Targets Forward 1Y CAGR,False,%,Growth,Ratios,,
+priceTargetsEstimateTwoYearCAGR,Price Targets Forward 2Y CAGR,False,%,Growth,Ratios,,
+priceTargetsEstimateThreeYearCAGR,Price Targets Forward 3Y CAGR,False,%,Growth,Ratios,,
+netIncome(GAAP)EstimateOneYearCAGR,Net Income (GAAP) Forward 1Y CAGR,False,%,Growth,Ratios,,
+netIncome(GAAP)EstimateTwoYearCAGR,Net Income (GAAP) Forward 2Y CAGR,False,%,Growth,Ratios,,
+netIncome(GAAP)EstimateThreeYearCAGR,Net Income (GAAP) Forward 3Y CAGR,False,%,Growth,Ratios,,
+100292,EPS (GAAP) Forward 1Y CAGR,False,%,Growth,Ratios,,
+100293,EPS (GAAP) Forward 2Y CAGR,False,%,Growth,Ratios,,
+ePS(GAAP)EstimateThreeYearCAGR,EPS (GAAP) Forward 3Y CAGR,False,%,Growth,Ratios,,
+netIncomeExclEstimateOneYearCAGR,Net Income Excl Forward 1Y CAGR,False,%,Growth,Ratios,,
+netIncomeExclEstimateTwoYearCAGR,Net Income Excl Forward 2Y CAGR,False,%,Growth,Ratios,,
+netIncomeExclEstimateThreeYearCAGR,Net Income Excl Forward 3Y CAGR,False,%,Growth,Ratios,,
+ePSExclEstimateOneYearCAGR,EPS Excl Forward 1Y CAGR,False,%,Growth,Ratios,,
+ePSExclEstimateTwoYearCAGR,EPS Excl Forward 2Y CAGR,False,%,Growth,Ratios,,
+ePSExclEstimateThreeYearCAGR,EPS Excl Forward 3Y CAGR,False,%,Growth,Ratios,,
+netIncomeNormalizedEstimateOneYearCAGR,Net Income Normalized Forward 1Y CAGR,False,%,Growth,Ratios,,
+netIncomeNormalizedEstimateTwoYearCAGR,Net Income Normalized Forward 2Y CAGR,False,%,Growth,Ratios,,
+netIncomeNormalizedEstimateThreeYearCAGR,Net Income Normalized Forward 3Y CAGR,False,%,Growth,Ratios,,
+ePSNormalizedEstimateOneYearCAGR,EPS Normalized Forward 1Y CAGR,False,%,Growth,Ratios,,
+ePSNormalizedEstimateTwoYearCAGR,EPS Normalized Forward 2Y CAGR,False,%,Growth,Ratios,,
+ePSNormalizedEstimateThreeYearCAGR,EPS Normalized Forward 3Y CAGR,False,%,Growth,Ratios,,
+100296,Revenue Forward 1Y CAGR,False,%,Growth,Ratios,,
+100297,Revenue Forward 2Y CAGR,False,%,Growth,Ratios,,
+revenueEstimateThreeYearCAGR,Revenue Forward 3Y CAGR,False,%,Growth,Ratios,,
+100300,EBITDA Forward 1Y CAGR,False,%,Growth,Ratios,,
+100301,EBITDA Forward 2Y CAGR,False,%,Growth,Ratios,,
+eBITDAEstimateThreeYearCAGR,EBITDA Forward 3Y CAGR,False,%,Growth,Ratios,,
+cashFlowPerShareEstimateOneYearCAGR,Cash Flow per Share Forward 1Y CAGR,False,%,Growth,Ratios,,
+cashFlowPerShareEstimateTwoYearCAGR,Cash Flow per Share Forward 2Y CAGR,False,%,Growth,Ratios,,
+cashFlowPerShareEstimateThreeYearCAGR,Cash Flow per Share Forward 3Y CAGR,False,%,Growth,Ratios,,
+eBITEstimateOneYearCAGR,EBIT Forward 1Y CAGR,False,%,Growth,Ratios,,
+eBITEstimateTwoYearCAGR,EBIT Forward 2Y CAGR,False,%,Growth,Ratios,,
+eBITEstimateThreeYearCAGR,EBIT Forward 3Y CAGR,False,%,Growth,Ratios,,
+eBTNormalizedEstimateOneYearCAGR,EBT Normalized Forward 1Y CAGR,False,%,Growth,Ratios,,
+eBTNormalizedEstimateTwoYearCAGR,EBT Normalized Forward 2Y CAGR,False,%,Growth,Ratios,,
+eBTNormalizedEstimateThreeYearCAGR,EBT Normalized Forward 3Y CAGR,False,%,Growth,Ratios,,
+eBTExclEstimateOneYearCAGR,EBT Excl Forward 1Y CAGR,False,%,Growth,Ratios,,
+eBTExclEstimateTwoYearCAGR,EBT Excl Forward 2Y CAGR,False,%,Growth,Ratios,,
+eBTExclEstimateThreeYearCAGR,EBT Excl Forward 3Y CAGR,False,%,Growth,Ratios,,
+eBTGAAPEstimateOneYearCAGR,EBT GAAP Forward 1Y CAGR,False,%,Growth,Ratios,,
+eBTGAAPEstimateTwoYearCAGR,EBT GAAP Forward 2Y CAGR,False,%,Growth,Ratios,,
+eBTGAAPEstimateThreeYearCAGR,EBT GAAP Forward 3Y CAGR,False,%,Growth,Ratios,,
+fFOEstimateOneYearCAGR,FFO Forward 1Y CAGR,False,%,Growth,Ratios,,
+fFOEstimateTwoYearCAGR,FFO Forward 2Y CAGR,False,%,Growth,Ratios,,
+fFOEstimateThreeYearCAGR,FFO Forward 3Y CAGR,False,%,Growth,Ratios,,
+100318,FFO per Share Forward 1Y CAGR,False,%,Growth,Ratios,,
+100319,FFO per Share Forward 2Y CAGR,False,%,Growth,Ratios,,
+fFOPerShareEstimateThreeYearCAGR,FFO per Share Forward 3Y CAGR,False,%,Growth,Ratios,,
+aFFOEstimateOneYearCAGR,AFFO Forward 1Y CAGR,False,%,Growth,Ratios,,
+aFFOEstimateTwoYearCAGR,AFFO Forward 2Y CAGR,False,%,Growth,Ratios,,
+aFFOEstimateThreeYearCAGR,AFFO Forward 3Y CAGR,False,%,Growth,Ratios,,
+aFFOPerShareEstimateOneYearCAGR,AFFO per Share Forward 1Y CAGR,False,%,Growth,Ratios,,
+aFFOPerShareEstimateTwoYearCAGR,AFFO per Share Forward 2Y CAGR,False,%,Growth,Ratios,,
+aFFOPerShareEstimateThreeYearCAGR,AFFO per Share Forward 3Y CAGR,False,%,Growth,Ratios,,
+effectiveTaxRateEstimateOneYearCAGR,Effective Tax Rate Forward 1Y CAGR,False,%,Growth,Ratios,,
+effectiveTaxRateEstimateTwoYearCAGR,Effective Tax Rate Forward 2Y CAGR,False,%,Growth,Ratios,,
+effectiveTaxRateEstimateThreeYearCAGR,Effective Tax Rate Forward 3Y CAGR,False,%,Growth,Ratios,,
+depreciation&AmortizationEstimateOneYearCAGR,Depreciation & Amortization Forward 1Y CAGR,False,%,Growth,Ratios,,
+depreciation&AmortizationEstimateTwoYearCAGR,Depreciation & Amortization Forward 2Y CAGR,False,%,Growth,Ratios,,
+depreciation&AmortizationEstimateThreeYearCAGR,Depreciation & Amortization Forward 3Y CAGR,False,%,Growth,Ratios,,
+freeCashFlowEstimateOneYearCAGR,Free Cash Flow Forward 1Y CAGR,False,%,Growth,Ratios,,
+freeCashFlowEstimateTwoYearCAGR,Free Cash Flow Forward 2Y CAGR,False,%,Growth,Ratios,,
+freeCashFlowEstimateThreeYearCAGR,Free Cash Flow Forward 3Y CAGR,False,%,Growth,Ratios,,
+bookValuePerShareEstimateOneYearCAGR,Book Value per Share Forward 1Y CAGR,False,%,Growth,Ratios,,
+bookValuePerShareEstimateTwoYearCAGR,Book Value per Share Forward 2Y CAGR,False,%,Growth,Ratios,,
+bookValuePerShareEstimateThreeYearCAGR,Book Value per Share Forward 3Y CAGR,False,%,Growth,Ratios,,
+cashFromOperationsEstimateOneYearCAGR,Cash From Operations Forward 1Y CAGR,False,%,Growth,Ratios,,
+cashFromOperationsEstimateTwoYearCAGR,Cash From Operations Forward 2Y CAGR,False,%,Growth,Ratios,,
+cashFromOperationsEstimateThreeYearCAGR,Cash From Operations Forward 3Y CAGR,False,%,Growth,Ratios,,
+capExEstimateOneYearCAGR,CapEx Forward 1Y CAGR,False,%,Growth,Ratios,,
+capExEstimateTwoYearCAGR,CapEx Forward 2Y CAGR,False,%,Growth,Ratios,,
+capExEstimateThreeYearCAGR,CapEx Forward 3Y CAGR,False,%,Growth,Ratios,,
+distributableCashEstimateOneYearCAGR,Distributable Cash Forward 1Y CAGR,False,%,Growth,Ratios,,
+distributableCashEstimateTwoYearCAGR,Distributable Cash Forward 2Y CAGR,False,%,Growth,Ratios,,
+distributableCashEstimateThreeYearCAGR,Distributable Cash Forward 3Y CAGR,False,%,Growth,Ratios,,
+distributableCashPerShareEstimateOneYearCAGR,Distributable Cash per Share Forward 1Y CAGR,False,%,Growth,Ratios,,
+distributableCashPerShareEstimateTwoYearCAGR,Distributable Cash per Share Forward 2Y CAGR,False,%,Growth,Ratios,,
+distributableCashPerShareEstimateThreeYearCAGR,Distributable Cash per Share Forward 3Y CAGR,False,%,Growth,Ratios,,
